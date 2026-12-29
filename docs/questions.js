@@ -13,7 +13,7 @@ const questions = [
     ja:["先行研究と比べて、どこに違いがありますか。","同じ条件で比較できる部分はどこですか。","対象、方法、評価のうち、どれを変えたか明確にします。","先行研究では平日の昼間に限ってバスの待ち時間を調べています。私は同じ集計方法で夕方の混雑時を調べます。まず昼間の結果を再現してから、観測する時間帯だけを変えます。"],
     en:["How does your work differ from earlier studies?","Which part can you compare under the same conditions?","Say exactly what changes in the population, method or evaluation.","The earlier study measured bus waiting times during weekday afternoons. I want to look at the evening rush. I'll reproduce the daytime result first and keep the calculation fixed when I change the time window."]},
   {id:"limits",group:"study",
-    ja:["今の研究で、まだ言えないことは何ですか。","それを確かめるには、どんなデータが必要ですか。","結論の範囲を具体的に区切り、その外側を検証する方法を述べます。","今のデータは一つの店舗の冬の売上だけです。季節が変わっても同じ傾向が出るかは分かりません。まず同じ店の夏の記録を集め、曜日をそろえて比較します。"],
+    ja:["今の研究で、まだ結論が出ていないことは何ですか。","それを確かめるには、どんなデータが必要ですか。","結論の範囲を具体的に区切り、その外側を検証する方法を述べます。","今のデータは一つの店舗の冬の売上だけです。季節が変わっても同じ傾向が出るかは分かりません。まず同じ店の夏の記録を集め、曜日をそろえて比較します。"],
     en:["What can't you conclude from your research yet?","What evidence would let you test that?","Draw a boundary around your claim, then explain how you would test one step beyond it.","So far I have winter sales from a single shop. I don't know if the pattern holds in summer. I'd collect summer records from the same shop and compare the same days of the week."]},
   {id:"semester",group:"study",
     ja:["入学後の半年間で、何をどこまで進めたいですか。","予定よりデータが集まらなければ、どうしますか。","最初の成果物と、計画を見直す時期を決めて話します。","最初の二か月で公開データを使って先行研究の図を一枚再現します。三か月目に観測数を確認して、少なければ対象を二つの路線に絞ります。半年後には誤差の大きい時間帯まで説明できるようにしたいです。"],
